@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>繊細さんのトリセツ「隠れた才能」発見ナビ｜Harmonic Synergy Startups</title>
+<meta name="description" content="繊細さん（HSP）専門。12の質問に答えると、あなたの特性と仕事で活きる強みをまとめた、あなた専用のトリセツ＆才能レポートが届きます。">
+<meta property="og:title" content="繊細さんのトリセツ「隠れた才能」発見ナビ">
+<meta property="og:description" content="繊細さん（HSP）専門。12の質問に答えると、あなたの特性と仕事で活きる強みをまとめた、あなた専用のトリセツ＆才能レポートが届きます。">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f8f4ee; --card:#ffffff; --ink:#3d3a36; --sub:#7a736b; --line:#e7dfd4;
+  --accent:#6f9a8d; --accent-dark:#557d71; --accent-soft:#e6f0ec;
+  --warm:#d9a06b; --warm-soft:#fbeee0;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+  line-height:1.9; font-size:16px; -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:640px;margin:0 auto;padding:24px 16px 48px}
+header.brand{text-align:center;color:var(--sub);font-size:13px;letter-spacing:.08em;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 22px;box-shadow:0 4px 18px rgba(80,60,40,.06)}
+h1{font-size:24px;line-height:1.5;margin:4px 0 16px;text-align:center}
+h1 small{display:block;font-size:14px;color:var(--accent-dark);font-weight:500;margin-bottom:4px}
+.subtitle{text-align:center;color:var(--accent-dark);font-weight:500;font-size:15px;margin:-6px 0 20px}
+p{margin:0 0 1em}
+.lead{color:var(--ink)}
+.note{font-size:13px;color:var(--sub)}
+.choices-sample{background:var(--accent-soft);border-radius:12px;padding:12px 16px;margin:0 0 1.2em}
+.choices-sample div{font-weight:500}
+.btn{
+  display:block;width:100%;border:0;border-radius:999px;cursor:pointer;
+  font:inherit;font-weight:700;font-size:17px;padding:15px 20px;
+  background:var(--accent);color:#fff;transition:background .15s, transform .1s;
+}
+.btn:hover{background:var(--accent-dark)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--sub);font-weight:500;font-size:14px;padding:10px}
+.btn.ghost:hover{color:var(--ink);background:transparent}
+.btn.warm{background:var(--warm)}
+.btn.warm:hover{background:#c88b55}
+.progress{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-size:14px;color:var(--sub)}
+.bar{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
+.bubble{
+  background:var(--warm-soft);border-radius:16px;padding:12px 16px;margin:0 0 18px;
+  font-size:15px;position:relative;animation:fade .4s ease;
+}
+.bubble::before{content:"💬";margin-right:6px}
+.qnum{font-size:14px;color:var(--accent-dark);font-weight:700;margin-bottom:6px}
+.qtext{font-size:19px;font-weight:500;line-height:1.7;margin:0 0 22px}
+.answers{display:grid;gap:12px}
+.answer{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:left;cursor:pointer;
+  font:inherit;font-size:17px;font-weight:500;color:var(--ink);
+  background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;
+  transition:border-color .15s, background .15s;
+}
+.answer:hover{border-color:var(--accent);background:var(--accent-soft)}
+.answer .num{
+  flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;
+  background:var(--accent-soft);color:var(--accent-dark);font-weight:700;font-size:15px;
+}
+.answer.selected{border-color:var(--accent);background:var(--accent-soft)}
+.back{margin-top:14px}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.screen{animation:fade .35s ease}
+
+/* レポート */
+.report h2{font-size:21px;text-align:center;line-height:1.5;margin:6px 0 20px}
+.report h3{
+  font-size:17px;margin:30px 0 12px;padding:8px 14px;border-radius:10px;
+  background:var(--accent-soft);color:var(--accent-dark);line-height:1.6;
+}
+.report h4{font-size:16px;margin:20px 0 8px;color:var(--ink)}
+.report ul{margin:0 0 1em;padding-left:1.3em}
+.report li{margin-bottom:.4em}
+.report .type{
+  border:2px solid var(--warm);border-radius:14px;padding:14px 16px;margin:12px 0 16px;background:var(--warm-soft);
+}
+.report .type b{display:block;font-size:17px;margin-bottom:4px}
+.report .talent{border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:0 0 18px}
+.report .talent b{display:block;margin-bottom:2px}
+.report .quote{color:var(--accent-dark);font-weight:500}
+.report .cta{
+  text-align:center;background:var(--warm-soft);border-radius:16px;padding:20px 16px;margin:24px 0 8px;
+}
+.report .cta a{
+  display:inline-block;margin-top:8px;background:var(--warm);color:#fff;text-decoration:none;
+  font-weight:700;border-radius:999px;padding:12px 22px;
+}
+.report .footer{font-size:13px;color:var(--sub);border-top:1px solid var(--line);margin-top:28px;padding-top:16px}
+.tools{display:grid;gap:10px;margin-top:22px}
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;
+  padding:10px 18px;border-radius:99px;font-size:14px;opacity:0;transition:opacity .3s;pointer-events:none;
+}
+.toast.show{opacity:1}
+footer.site{text-align:center;font-size:12px;color:var(--sub);margin-top:24px}
+
+@media print{
+  body{background:#fff;font-size:12pt}
+  .wrap{max-width:none;padding:0}
+  .card{border:0;box-shadow:none;padding:0}
+  .tools,.toast,header.brand,footer.site{display:none !important}
+  .report h3{break-after:avoid}
+  .report .talent,.report .type{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="brand">繊細さん専門起業塾 Harmonic Synergy Startups</header>
+  <main id="app" class="card" aria-live="polite"></main>
+  <footer class="site">© Harmonic Synergy Startups</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+/* =========================================================
+   繊細さんのトリセツ「隠れた才能」発見ナビ（旧：ひとりビジネス適性診断のGem。AIを使わない版）
+   - 回答はブラウザの中だけで処理し、どこにも送信・保存しない
+   - 文章の部品はこのファイルの中の QUESTIONS / REPORT にまとめている
+   ========================================================= */
+
+const WEBINAR_URL = "https://www.hsstartups.com/funnel001/free-present-webiner001";
+
+/* 回答の値：1＝当てはまる（2点）、2＝どちらとも言えない（1点）、3＝当てはまらない（0点） */
+const CHOICES = [
+  { v: 1, label: "当てはまる" },
+  { v: 2, label: "どちらとも言えない" },
+  { v: 3, label: "当てはまらない" },
+];
+const point = v => (v === 1 ? 2 : v === 2 ? 1 : 0);
+
+/* 質問と、回答ごとのひとことコメント（comments[0]＝当てはまる, [1]＝どちらとも, [2]＝当てはまらない） */
+const QUESTIONS = [
+  { text: "職場や日常で、周囲の音・光・人の不機嫌な空気などの刺激を敏感に察知して疲れてしまうことがありますか？",
+    comments: ["刺激をたくさん受け取ってきたのですね。毎日それだけで、本当にがんばってこられたと思います。",
+               "場面によって感じ方が変わるのですね。その揺らぎも、大切な感覚です。",
+               "刺激に振り回されにくいのは、心強い持ち味ですね。"] },
+  { text: "何か行動を起こす前に深く考えたり、人の気持ちやその場の空気を察して先回りして動くことが多いですか？",
+    comments: ["先回りして動けるのは、深く考え、人を思いやれる証拠ですね。",
+               "じっくり考えるときも、すぐ動くときもあるのですね。",
+               "迷わず動ける軽やかさがあるのですね。"] },
+  { text: "大勢の浅い付き合いや一対多の場よりも、信頼できる少人数との深いコミュニケーションを好みますか？",
+    comments: ["深いつながりを大切にされているのですね。",
+               "場に合わせて、人との関わり方を選べているのですね。",
+               "いろいろな人と関わる場も、楽しめるのですね。"] },
+  { text: "疲れやすい一方で、新しい情報や興味のあるテーマに触れるとワクワクして試してみたくなりますか？",
+    comments: ["好奇心のアンテナが、しっかり立っているのですね。",
+               "興味の向き方にも、波があるのかもしれませんね。",
+               "慣れ親しんだものを大切にされるのですね。"] },
+  { text: "『安全に引きこもりたい気持ち』と『外の世界へ挑戦したい気持ち』のギャップ（アクセルとブレーキ）に悩みますか？",
+    comments: ["アクセルとブレーキの間で、ずっと揺れてこられたのですね。その葛藤は、あなたが弱いからではありません。",
+               "ときどき、そんな揺れを感じることがあるのですね。",
+               "気持ちの向きが、比較的そろっているのですね。"] },
+  { text: "同じ作業の繰り返しよりも、自分なりに工夫したり、新しいアイデアや改善案を考えるのが好きですか？",
+    comments: ["工夫する力は、ひとりビジネスで大きく生きる力です。",
+               "決まった作業にも、工夫する作業にも向き合えるのですね。",
+               "決まった手順を着実にこなせるのは、立派な強みです。"] },
+  { text: "人が気づかないような細かい違和感や工夫点に気づき、クオリティ高く仕上げるのが得意ですか？",
+    comments: ["細かな違和感に気づける目は、なかなか持てないものです。",
+               "得意なテーマのときは、細部まで目が届くのかもしれませんね。",
+               "全体を大きくとらえる見方も、大切な視点です。"] },
+  { text: "相手が言葉にしていない要望や困り事を察して、親身にサポートすることが得意ですか？",
+    comments: ["言葉にならない思いを汲み取れるのは、すてきな力ですね。",
+               "相手や場面によって、自然と気づけることがあるのですね。",
+               "相手の言葉をそのまま受け止める誠実さがあるのですね。"] },
+  { text: "難しい概念や知識を自分なりに整理し、他人にわかりやすく噛み砕いて伝えることが得意ですか？",
+    comments: ["難しいことをかみ砕ける力は、教える仕事でそのまま生きます。",
+               "得意な分野なら、整理して伝えられるのかもしれませんね。",
+               "伝え方は、あとからいくらでも身につけられますよ。"] },
+  { text: "明確なゴールと集中できる環境さえあれば、すさまじいスピードとクオリティで成果を出せますか？",
+    comments: ["環境が整ったときのあなたは、きっと驚くほどの力を発揮されるのですね。",
+               "集中できるかどうかは、そのときの条件しだいなのですね。",
+               "一定のペースでコツコツ進められるのも、心強い力です。"] },
+  { text: "不特定多数へのアピールは苦手でも、一対一で人の悩みを聞き、心深く寄り添うことができますか？",
+    comments: ["一対一で寄り添える力は、多くの人の支えになります。",
+               "心を開ける相手には、深く寄り添えるのかもしれませんね。",
+               "ほどよい距離感を保てるのも、大切なバランス感覚です。"] },
+  { text: "単なるお金のためだけでなく、自分の価値観や美学に合った「意義深い仕事」をしたいと思いますか？",
+    comments: ["自分の価値観を大切にしたいお気持ち、とてもよく伝わってきます。",
+               "お金と意義、どちらも大切にしたいのですね。",
+               "現実的に考えられるのは、続けていくうえで大きな強みです。"] },
+];
+
+/* ---------- レポートの文章の部品 ---------- */
+
+/* 1. 客観分析：質問1〜3（[当てはまる, どちらとも, 当てはまらない]） */
+const ANALYSIS = [
+  ["「周囲の音・光・人の不機嫌な空気などの刺激を敏感に察知して疲れてしまう」と答えてくださいました。ほかの人が気にとめない情報まで受け取っているため、刺激の多い職場では、特別なことをしていなくてもエネルギーが少しずつ減っていく状態だったのかもしれません。",
+   "刺激の感じ方は「どちらとも言えない」とのことでした。日によって、場所によって、疲れ方が変わることがあるのかもしれません。",
+   "刺激そのものには、比較的振り回されにくい傾向がうかがえます。"],
+  ["「行動する前に深く考え、人の気持ちやその場の空気を察して先回りして動く」ことが多いとのことでした。周りに気を配りながら働くことは、外からは見えにくい大きなエネルギーを使います。評価されにくい気配りを、ずっと続けてこられたのかもしれません。",
+   "深く考えてから動くか、すぐに動くかは、場面によって変わるようです。",
+   "考えすぎずに動ける、軽やかさがある傾向がうかがえます。"],
+  ["「大勢との浅い付き合いより、信頼できる少人数との深いコミュニケーションを好む」とのことでした。大人数の会議や雑談、飲み会が多い職場では、気づかないうちに無理を重ねてこられたのかもしれません。",
+   "人との関わりは、相手や場面によって心地よさが変わるようです。",
+   "大勢の場にも、比較的なじみやすい傾向がうかがえます。"],
+];
+const ANALYSIS_CLOSE_MISMATCH = "もし、これまで「自分は疲れやすい」「みんなと同じようにできない」と感じてきたとしたら、それは個人の能力不足ではなく、周囲の刺激や環境の性質と、あなたの感じ方とのミスマッチだった可能性があります。";
+const ANALYSIS_CLOSE_OTHER = "刺激そのものよりも、仕事の進め方や、意義を感じられるかどうかといった別の要素が、あなたの働きやすさに影響しているのかもしれません。";
+
+/* 2. 特性鑑定：基本特性（質問1〜3が「当てはまる」か「どちらとも言えない」のときに入れる言葉） */
+const BASE_TRAITS = ["豊かな感受性と観察力", "物事を深く考え、人を思いやる共感力", "信頼関係を丁寧に育てる誠実さ"];
+
+const TYPES = {
+  kakure: {
+    name: "かくれ繊細さん（HSS傾向あり）タイプ",
+    text: "新しいことにワクワクして飛び込みたい気持ちと、刺激に疲れやすい繊細さを、両方あわせ持つ傾向が見られます。一見すると活発で好奇心旺盛に見えるため、周りからも自分でも繊細さに気づきにくく、「やる気はあるのに、すぐ疲れてしまう」と悩みやすいかもしれません。\nこのタイプの方には、情熱の火を消さずに、疲れすぎない範囲で小さく挑戦する進め方が合いやすいと考えられます。たとえば、新しいことは「お試し」として期間を区切って始め、終わったら必ず回復の時間を取る、というリズムです。",
+    step2: "アクセルを踏みやすいぶん、気づかないうちにエネルギーを使い果たしてしまうことがあるかもしれません。カレンダーにあらかじめ「完全な1人の時間（回復日）」を書き込み、ほかの予定と同じように守ることをおすすめします。目安として、刺激の多い予定が入った翌日は、予定を入れない日にしておくと安心です。",
+  },
+  jikkuri: {
+    name: "じっくり深める専門探求タイプ",
+    text: "刺激の多い新しい場へ次々と飛び込むよりも、安心できる環境で、ひとつのテーマをじっくり深めていくことに喜びを感じやすい傾向が見られます。\nこのタイプの方には、まず心と体が落ち着ける環境を整え、自分のペースで少しずつ知識や経験を積み上げていく進め方が合いやすいと考えられます。時間をかけて深めたものは、やがて人に伝えられる専門性になっていきます。",
+    step2: "疲れがたまってから休むのではなく、先に回復の時間を確保しておくことで、エネルギーを一定に保ちやすくなります。週に1日は「完全な1人の時間（回復日）」をカレンダーに書き込み、静かに過ごす日として守ってみてください。毎日の中にも、10分だけ一人になれる時間をつくると、心が整いやすくなります。",
+  },
+};
+
+/* 3. 隠れた才能：質問7〜11（index 6〜10） */
+const TALENTS = {
+  6: { name: "細部に気づく洞察力",
+       quote: "人が気づかないような細かい違和感や工夫点に気づき、クオリティ高く仕上げるのが得意",
+       text: "オンライン講座では、受講生がつまずきやすい小さなポイントや、説明の分かりにくさに気づけることが、そのまま講座の質になります。「ここまで丁寧で分かりやすい講座は初めて」と感じてもらえる内容を、自然につくれる可能性があります。" },
+  7: { name: "言葉にならない思いを察する力",
+       quote: "相手が言葉にしていない要望や困り事を察して、親身にサポートすることが得意",
+       text: "講座のテーマ選びや内容づくりで、受講生が自分でもまだ言葉にできていない悩みを、先回りして形にできるかもしれません。「まさにこれが知りたかった」と言ってもらえる講座につながる、大切な力です。" },
+  8: { name: "分かりやすく伝える言語化の力",
+       quote: "難しい概念や知識を自分なりに整理し、他人にわかりやすく噛み砕いて伝えることが得意",
+       text: "これは、オンライン講座づくりの中心になる力そのものです。あなたがこれまでに積み重ねてきた経験や知識を、初めての人にも分かる順序に整理して届けられる可能性があります。" },
+  9: { name: "集中したときの爆発的な力",
+       quote: "明確なゴールと集中できる環境さえあれば、すさまじいスピードとクオリティで成果を出せる",
+       text: "ひとりビジネスは、自分で環境を整えられる働き方です。静かな時間と明確なゴールを用意できれば、会社では発揮しきれなかった力を、短い時間で形にできるかもしれません。" },
+  10: { name: "一対一で深く寄り添う力",
+       quote: "不特定多数へのアピールは苦手でも、一対一で人の悩みを聞き、心深く寄り添うことができる",
+       text: "大勢に向けた派手な発信よりも、一人ひとりの心に深く届くメッセージを生み出せる可能性があります。少人数の相談や、受講生に寄り添うフォローを通じて、長く続く信頼関係を育てていけるでしょう。" },
+};
+/* 質問7〜11に「当てはまる」がないときに使う才能（質問1〜4・6・12の回答から） */
+const EXTRA_TALENTS = {
+  0: { name: "細やかな変化に気づく感受性",
+       text: "人が見過ごす小さな変化に気づける感受性は、受講生の表情や反応の変化を感じ取り、つまずく前にそっと手を差し伸べる力になります。" },
+  1: { name: "先を見通して準備する思慮深さ",
+       text: "行動する前に深く考え、先回りできる力は、受講生が迷わずに進める講座の流れを組み立てるときに、大きく生きる可能性があります。" },
+  2: { name: "深い信頼関係を育てる力",
+       text: "少人数との深いつながりを大切にできる力は、数を追うのではなく、一人ひとりと長く続く関係を築いていくひとりビジネスと、相性が良い可能性があります。" },
+  3: { name: "学び続けられる好奇心",
+       text: "興味のあるテーマにワクワクできる好奇心は、学んだことを自分の言葉で整理し、講座として人に届けていく原動力になります。" },
+  5: { name: "工夫を重ねる探求心",
+       text: "自分なりに工夫し、改善を重ねるのが好きな探求心は、講座の内容を少しずつ磨き上げ、より分かりやすくしていく力になります。" },
+  11: { name: "価値観を大切にする誠実さ",
+       text: "自分の価値観や美学に合った仕事をしたいという思いは、あなたにしかつくれない講座の「芯」になり、同じ思いを持つ人の共感を呼ぶ可能性があります。" },
+};
+const TALENT_SINCERE = { name: "自分の感覚に丁寧に向き合える誠実さ",
+  text: "12の質問の一つひとつに、ご自身の感覚を確かめながら答えてくださったこと。その丁寧さと慎重さこそ、人から信頼される土台になる力です。才能は、仕事の場面が変わってはじめて表に出てくることも多いものです。これから少しずつ、あなたらしい強みが育っていく可能性があります。" };
+const DRIVERS = {
+  5: "自分なりに工夫したり、新しいアイデアを考えたりするのが好き。この探求心は、講座の内容を少しずつ良くしていく原動力になります。",
+  11: "自分の価値観や美学に合った、意義深い仕事をしたい。この思いは、あなたにしかつくれない講座の「芯」になります。",
+};
+
+/* 4. 処方箋：取扱説明書の部品（質問の index → 回答が「当てはまる」か「どちらとも言えない」のときに入れる） */
+const MANUAL = {
+  drain: {
+    0: "音や人の出入りが多いオープンな場所での長時間の作業",
+    2: "大人数の会議や飲み会、一対多で注目を浴びる場",
+    1: "常に周りの空気を読み続けなければならない職場",
+    9: "ゴールがあいまいで、何度も作業を中断される環境",
+    4: "予定をぎっしり詰め込みすぎた週",
+    5: "工夫の余地がなく、同じ作業をひたすら繰り返す仕事",
+    11: "意義を感じられないノルマや数字だけを追う仕事",
+  },
+  drainDefault: ["自分のペースを崩される急な予定変更", "休む時間が取れないほど詰め込まれたスケジュール"],
+  best: {
+    0: "静かで、照明や音を自分で調整できる場所",
+    2: "信頼できる少人数と、落ち着いてやりとりできる関係",
+    9: "ゴールが明確で、まとまった集中時間を確保できる環境",
+    5: "やり方の工夫や改善を、自分に任せてもらえる仕事",
+    3: "新しいテーマや学びに、自分のペースで触れられる環境",
+    10: "一対一で、相手の話にじっくり耳を傾けられる場",
+    11: "自分の価値観に合い、意義を感じられる仕事",
+  },
+  bestDefault: ["自分のペースで進められ、休むタイミングも自分で決められる環境", "安心して相談できる人がそばにいる環境"],
+  rules: {
+    0: "刺激の多い予定のあとには、必ず回復の時間をセットで入れる",
+    1: "先回りして疲れたときは「今は自分が背負わなくていい」と、心の中で区切りをつける",
+    4: "アクセルとブレーキの両方を認め、挑戦は「小さく試す」から始める",
+    3: "ワクワクに飛び込む前に、今日の体力の残量を確かめる",
+    9: "集中したい作業の時間は、カレンダーで先に押さえておく",
+    6: "完璧を目指しすぎず、8割の出来でいったん形にしてみる",
+    11: "迷ったときは「自分の価値観に合っているか」を判断の軸にする",
+  },
+  rulesDefault: ["疲れを感じる前に、こまめに小さな休憩をとる", "できたことを1日1つ書き出して、自分をねぎらう"],
+};
+
+/* パターンB（非HSP／メンタル安定・自己保持型）の固定文 */
+const PATTERN_B = {
+  analysis: "質問への回答から、あなたは周囲の刺激や他者の感情に過度に振り回されることなく、ご自身の軸をフラットに保てる精神的安定感をお持ちの傾向がうかがえます。\n感情論に左右されにくく、どのような環境であっても冷静で客観的な判断を下しやすい強みがあると言えます。",
+  typeName: "メンタル安定・ロジカル推進タイプ",
+  typeText: "外部の刺激や同調圧力にエネルギーを奪われにくく、ご自身のペースとロジックを保ちながら、目標に向かって着実に進んでいけるタフさをお持ちのようです。",
+  talentLead: "どのような環境でもブレずにパフォーマンスを発揮できる「客観性」が、大きな武器になる可能性があります。",
+  talents: [
+    ["感情論に惑わされない客観的分析力", "客観的な事実に基づき、物事をフラットかつ冷静に判断しやすい傾向があります。"],
+    ["高いストレス耐性と自己保持力", "他者の期待やビジネスの流行に流されず、自分のスタンスを維持できる可能性があります。"],
+    ["再現性の高い仕組み化能力", "個人の感情に頼らず、ロジカルで再現性の高いビジネスモデルや講座を構築できる可能性があります。"],
+  ],
+  drain: ["根拠のないノリや過度な同調圧力", "感情論だけで物事が決まっていく環境"],
+  best: ["ロジカルでルールが明確な環境", "自分のペースで淡々と作業を進められる環境"],
+  rules: ["流行や雰囲気に惑わされず、合理的な手順と仕組みを優先する"],
+  step2Title: "ロジカルな思考と仕組みの構築",
+  step2: "持ち前の客観性を活かし、ご自身の知識やスキルを、再現性のある「仕組み」として整理・構造化するアプローチがマッチしやすいと考えられます。",
+  step3: "あなたの冷静で構造的な視点を活かし、他者の課題を解決するオンライン講座や、自動化の仕組みを構築してみるのも有効な選択肢です。スマートに「静かな自立」を実現する手助けとなるでしょう。",
+};
+
+const DISCLAIMER = "※本ツールは、ご自身の特性や今後のキャリアの可能性を整理・発見していただくためのサポートを目的として提供しております。結果はあくまで自己理解のための目安（ガイドライン）であり、将来の成果やキャリアの成功を保証するものではありません。本ツールの利用および結果に基づいたご自身の判断・行動につきましては、あらかじめご自身の責任において行っていただけますようお願い申し上げます。";
+
+/* ---------- 画面の制御 ---------- */
+const app = document.getElementById("app");
+let answers = [];   // answers[i] = 1 | 2 | 3
+let current = 0;
+
+const esc = s => s.replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const paras = s => s.split("\n").map(t => `<p>${esc(t)}</p>`).join("");
+
+function show(html) {
+  app.innerHTML = `<div class="screen">${html}</div>`;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+function renderStart() {
+  answers = []; current = 0;
+  show(`
+    <h1><small>繊細さん（HSP）専門 キャリアカウンセリング</small>繊細さんのトリセツ<br>「隠れた才能」発見ナビ</h1>
+    <p class="subtitle">〜12の質問で、あなたの特性と「仕事で活きる強み」が見つかる〜</p>
+    <p>こんにちは、初めまして。<br>繊細さん専門起業塾 Harmonic Synergy Startups の「繊細さんのトリセツ「隠れた才能」発見ナビ」へ、ようこそ。</p>
+    <p>このナビでは、12の質問を通じて、あなたの内側にある『特性』と『仕事で発揮されやすい強みの可能性』を整理し、あなた専用のトリセツ（取扱説明書）と才能レポートをお届けします。</p>
+    <p>向き・不向きを判定するものではありません。これまでの働き方や日々の感覚を振り返り、ご自身の強みやこれからのキャリアの選択肢を再発見するきっかけとして、ご活用くださいね。</p>
+    <p>質問は【1問ずつ】表示されます（全12問・約3分）。難しく考えず、直感で次の3つから選んでください。</p>
+    <div class="choices-sample">
+      <div>1. 当てはまる</div><div>2. どちらとも言えない</div><div>3. 当てはまらない</div>
+    </div>
+    <button class="btn" id="startBtn">さっそく、はじめる</button>
+    <p class="note" style="margin-top:14px;text-align:center">回答はお使いの端末の中だけで処理され、どこにも送信・保存されません。</p>
+  `);
+  document.getElementById("startBtn").onclick = () => renderQuestion(0);
+}
+
+function renderQuestion(i) {
+  current = i;
+  const q = QUESTIONS[i];
+  const prev = i > 0 ? answers[i - 1] : null;
+  const bubble = prev ? `<div class="bubble">${esc(QUESTIONS[i - 1].comments[prev - 1])}</div>` : "";
+  show(`
+    <div class="progress"><span>${i + 1} / 12</span><div class="bar"><span style="width:${(i / 12) * 100}%"></span></div></div>
+    ${bubble}
+    <div class="qnum">質問 ${i + 1} / 12</div>
+    <p class="qtext">${esc(q.text)}</p>
+    <div class="answers">
+      ${CHOICES.map(c => `<button class="answer${answers[i] === c.v ? " selected" : ""}" data-v="${c.v}"><span class="num">${c.v}</span>${c.label}</button>`).join("")}
+    </div>
+    ${i > 0 ? `<button class="btn ghost back" id="backBtn">← 1つ前の質問に戻る</button>` : ""}
+  `);
+  app.querySelectorAll(".answer").forEach(b => b.onclick = () => {
+    answers[i] = Number(b.dataset.v);
+    answers.length = Math.max(answers.length, i + 1);
+    if (i < 11) renderQuestion(i + 1); else renderFinish();
+  });
+  const back = document.getElementById("backBtn");
+  if (back) back.onclick = () => renderQuestion(i - 1);
+}
+
+function renderFinish() {
+  show(`
+    <div class="progress"><span>12 / 12</span><div class="bar"><span style="width:100%"></span></div></div>
+    <div class="bubble">${esc(QUESTIONS[11].comments[answers[11] - 1])}</div>
+    <p>全12問の質問にご回答いただき、本当にありがとうございました！<br>ご自身の感覚に向き合ってくださったことに感謝いたします。</p>
+    <p>回答内容をもとに、あなた専用のトリセツ＆才能レポートをお作りしました。</p>
+    <button class="btn warm" id="reportBtn">トリセツ＆才能レポートを見る</button>
+    <button class="btn ghost back" id="backBtn">← 最後の質問に戻る</button>
+  `);
+  document.getElementById("reportBtn").onclick = renderReport;
+  document.getElementById("backBtn").onclick = () => renderQuestion(11);
+}
+
+/* ---------- 判定 ---------- */
+function judge() {
+  const noCount = answers.filter(v => v === 3).length;
+  const pattern = noCount >= 10 ? "B" : "A";
+  const type = point(answers[3]) + point(answers[4]) >= 3 ? "kakure" : "jikkuri";
+  return { pattern, type };
+}
+
+const yes = i => answers[i] === 1;
+const yesOrMaybe = i => answers[i] === 1 || answers[i] === 2;
+
+function pick(map, defaults, max) {
+  // 「当てはまる」を先に、次に「どちらとも言えない」を入れる。足りなければ既定の文で補う
+  const keys = Object.keys(map).map(Number);
+  const list = [...keys.filter(yes), ...keys.filter(k => answers[k] === 2)].map(k => map[k]);
+  for (const d of defaults) { if (list.length >= 2) break; list.push(d); }
+  return list.slice(0, max);
+}
+
+const ul = items => `<ul>${items.map(t => `<li>${esc(t)}</li>`).join("")}</ul>`;
+
+function reportHeader() {
+  return `<h2>【あなたのトリセツ＆才能レポート】<br><small style="font-size:15px;font-weight:500">繊細さんのトリセツ「隠れた才能」発見ナビ</small></h2>`;
+}
+
+function reportFooter() {
+  return `
+    <h3>5. 【次へのご案内】「静かな自立」を加速させる無料ウェビナー</h3>
+    <div class="cta">
+      <p style="margin:0">▼【動画解説】AIと歩む『静かな自立』無料ウェビナーはこちら</p>
+      <a href="${WEBINAR_URL}" target="_blank" rel="noopener">無料ウェビナーを見る</a>
+    </div>
+    <p style="text-align:center;margin-top:18px">あなたのペースで歩み出す『静かな自立』を、心から応援しています！</p>
+    <div class="footer">
+      <p><b>【発行元】</b><br>繊細さん専門起業塾 Harmonic Synergy Startups</p>
+      <p><b>【免責事項】</b><br>${esc(DISCLAIMER)}</p>
+    </div>`;
+}
+
+function reportA(type) {
+  // 1. 客観分析
+  const analysis = [0, 1, 2].map(i => ANALYSIS[i][answers[i] - 1]);
+  const anyYes = [0, 1, 2].some(yes);
+  const close = anyYes ? ANALYSIS_CLOSE_MISMATCH : ANALYSIS_CLOSE_OTHER;
+
+  // 2. 特性鑑定
+  const traits = [0, 1, 2].filter(yesOrMaybe).map(i => BASE_TRAITS[i]);
+  const baseHtml = traits.length
+    ? `<p>あなたには、次のような力が備わっている傾向が見られます。</p>${ul(traits)}<p>これらは、刺激の多い環境では疲れの原因にもなりますが、環境さえ合えば、人の役に立つ丁寧な仕事につながる力です。</p>`
+    : "<p>刺激に左右されにくく、ご自身のペースを保ちやすい傾向が見られます。そのうえで、後半の質問で答えてくださった感覚が、あなたらしさを形づくっているようです。</p>";
+  const T = TYPES[type];
+
+  // 3. 隠れた才能
+  // 才能は必ず1つ以上出す：質問7〜11の「当てはまる」→ なければ「どちらとも言えない」→ なければ他の質問から → それもなければ誠実さ
+  const card = (name, lead, text) => `<div class="talent"><b>${esc(name)}</b><p>${lead}${esc(text)}</p></div>`;
+  const cards = [];   // { name, html }
+  const used = new Set();
+  [6, 7, 8, 9, 10].filter(yes).forEach(i => { used.add(i);
+    cards.push({ name: TALENTS[i].name, html: card(TALENTS[i].name, `<span class="quote">「${esc(TALENTS[i].quote)}」</span>と答えてくださいました。`, TALENTS[i].text) }); });
+  if (!cards.length) {
+    [6, 7, 8, 9, 10].filter(i => answers[i] === 2).slice(0, 2).forEach(i => { used.add(i);
+      cards.push({ name: TALENTS[i].name, html: card(TALENTS[i].name, `<span class="quote">「${esc(TALENTS[i].quote)}」</span>には「どちらとも言えない」と答えてくださいました。場面によっては、すでに発揮されている力かもしれません。`, TALENTS[i].text) }); });
+  }
+  if (!cards.length) {
+    const extra = Object.keys(EXTRA_TALENTS).map(Number);
+    [...extra.filter(yes), ...extra.filter(i => answers[i] === 2)].slice(0, 2).forEach(i => { used.add(i);
+      cards.push({ name: EXTRA_TALENTS[i].name, html: card(EXTRA_TALENTS[i].name, "", EXTRA_TALENTS[i].text) }); });
+  }
+  if (!cards.length) cards.push({ name: TALENT_SINCERE.name, html: card(TALENT_SINCERE.name, "", TALENT_SINCERE.text) });
+  let talentHtml = cards.map(c => c.html).join("");
+  const maybeIdx = [6, 7, 8, 9, 10].filter(i => answers[i] === 2 && !used.has(i));
+  if (maybeIdx.length) {
+    talentHtml += `<h4>これから育っていきそうな力</h4><p>「どちらとも言えない」と答えた次の力も、場面が合えば伸びていく可能性があります。</p>${ul(maybeIdx.map(i => TALENTS[i].name))}`;
+  }
+  const drivers = [5, 11].filter(i => yes(i) && !used.has(i)).map(i => DRIVERS[i]);
+  if (drivers.length) talentHtml += `<h4>あなたの原動力</h4>${ul(drivers)}`;
+
+  // 4. 処方箋
+  const drain = pick(MANUAL.drain, MANUAL.drainDefault, 4);
+  const best = pick(MANUAL.best, MANUAL.bestDefault, 4);
+  const rules = pick(MANUAL.rules, MANUAL.rulesDefault, 4);
+  const talentNames = cards.map(c => c.name).join("、");
+  const step3 = `あなたの${talentNames}は、「オンライン講座」のような自分のコンテンツとして形にすることで、自分のペースで人の役に立てる力になります。満員電車や大勢の会議に合わせるのではなく、あなたに合う環境で価値を届ける『静かな自立』という選択肢も、考えてみてはいかがでしょうか。`;
+
+  return `
+    ${reportHeader()}
+    <h3>1. 【客観分析】環境や働き方における「傾向の整理」</h3>
+    ${analysis.map(t => `<p>${esc(t)}</p>`).join("")}
+    <p>${esc(close)}</p>
+
+    <h3>2. 【特性鑑定】あなたの特性と傾向の整理</h3>
+    <h4>基本特性</h4>
+    ${baseHtml}
+    <h4>タイプ判定</h4>
+    <div class="type"><b>『${esc(T.name)}』の傾向</b></div>
+    ${paras(T.text)}
+
+    <h3>3. 【才能】回答から見えた「あなたの隠れた才能」</h3>
+    ${talentHtml}
+
+    <h3>4. 【処方箋】ご自身の力を活かすための「3つのご提案」</h3>
+    <h4>STEP 1：あなた専用『取扱説明書（簡易トリセツ）』の参考例</h4>
+    <p><b>負担になりやすい「エネルギー浪費環境」の例</b></p>${ul(drain)}
+    <p><b>力を発揮しやすい「ベスト環境」の例</b></p>${ul(best)}
+    <p><b>おすすめの「取扱ルール案」</b></p>${ul(rules)}
+    <h4>STEP 2：生活とエネルギーの整え（活動と休養のベースづくり）</h4>
+    <p>${esc(T.step2)}</p>
+    <h4>STEP 3：才能を発揮する「第二の表現の場」をつくる</h4>
+    <p>${esc(step3)}</p>
+    ${reportFooter()}`;
+}
+
+function reportB() {
+  const B = PATTERN_B;
+  return `
+    ${reportHeader()}
+    <h3>1. 【客観分析】環境に左右されず力を発揮できる理由</h3>
+    ${paras(B.analysis)}
+    <h3>2. 【特性鑑定】あなたの特性と傾向の整理</h3>
+    <h4>タイプ判定</h4>
+    <div class="type"><b>『${esc(B.typeName)}』の傾向</b></div>
+    <p>${esc(B.typeText)}</p>
+    <h3>3. 【才能】回答から見えた「あなたの隠れた才能」</h3>
+    <p>${esc(B.talentLead)}</p>
+    ${B.talents.map(([n, t]) => `<div class="talent"><b>${esc(n)}</b><p>${esc(t)}</p></div>`).join("")}
+    <h3>4. 【処方箋】ご自身の力を活かすための「3つのご提案」</h3>
+    <h4>STEP 1：あなた専用『取扱説明書（簡易トリセツ）』の参考例</h4>
+    <p><b>負担になりやすい環境の例</b></p>${ul(B.drain)}
+    <p><b>力を発揮しやすい環境の例</b></p>${ul(B.best)}
+    <p><b>おすすめの「取扱ルール案」</b></p>${ul(B.rules)}
+    <h4>STEP 2：${esc(B.step2Title)}</h4>
+    <p>${esc(B.step2)}</p>
+    <h4>STEP 3：才能を発揮する「第二の表現の場」をつくる</h4>
+    <p>${esc(B.step3)}</p>
+    ${reportFooter()}`;
+}
+
+function renderReport() {
+  const { pattern, type } = judge();
+  show(`
+    <article class="report" id="report">${pattern === "A" ? reportA(type) : reportB()}</article>
+    <div class="tools">
+      <button class="btn" id="printBtn">PDFで保存する（印刷）</button>
+      <button class="btn" id="copyBtn" style="background:#8fa9a1">レポートの文章をコピーする</button>
+      <button class="btn ghost" id="retryBtn">もう一度はじめる</button>
+    </div>
+    <p class="note" style="text-align:center;margin-top:8px">※このページを閉じるとレポートは消えます。保存しておきたい方は、上のボタンをお使いください。</p>
+  `);
+  document.getElementById("printBtn").onclick = () => window.print();
+  document.getElementById("copyBtn").onclick = copyReport;
+  document.getElementById("retryBtn").onclick = renderStart;
+}
+
+async function copyReport() {
+  const text = document.getElementById("report").innerText.replace(/\n{3,}/g, "\n\n");
+  try {
+    await navigator.clipboard.writeText(text);
+    toast("レポートの文章をコピーしました");
+  } catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); toast("レポートの文章をコピーしました"); }
+    catch (e2) { toast("コピーできませんでした。文章を長押しして選択してください"); }
+    ta.remove();
+  }
+}
+
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  setTimeout(() => t.classList.remove("show"), 2200);
+}
+
+renderStart();
+</script>
+</body>
+</html>
