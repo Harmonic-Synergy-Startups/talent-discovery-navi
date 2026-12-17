@@ -135,7 +135,9 @@ footer.site{text-align:center;font-size:12px;color:var(--sub);margin-top:24px}
    - 文章の部品はこのファイルの中の QUESTIONS / REPORT にまとめている
    ========================================================= */
 
-const WEBINAR_URL = "https://www.hsstartups.com/funnel001/free-present-webiner001";
+const ROADMAP_URL = "https://harmonic-synergy-startups.github.io/three-year-roadmap/";
+// Kindle読者の目印（?from=kindle）を記録する。3つの特典ページは同じドメインなので、記録は共通で使われる
+try { if (/[?&]from=kindle(&|$)/.test(location.search)) localStorage.setItem("hss_from_kindle", "1"); } catch (e) {}
 
 /* 回答の値：1＝当てはまる（2点）、2＝どちらとも言えない（1点）、3＝当てはまらない（0点） */
 const CHOICES = [
@@ -421,10 +423,10 @@ function reportHeader() {
 
 function reportFooter() {
   return `
-    <h3>5. 【次へのご案内】「静かな自立」を加速させる無料ウェビナー</h3>
+    <h3>5. 【次の一歩】見つけた強みを、3年かけて「資産」に育てる</h3>
     <div class="cta">
-      <p style="margin:0">▼【動画解説】AIと歩む『静かな自立』無料ウェビナーはこちら</p>
-      <a href="${WEBINAR_URL}" target="_blank" rel="noopener">無料ウェビナーを見る</a>
+      <p style="margin:0">あなたの特性と強みが分かったら、次は全体の地図を手に入れましょう。<br>本業を持つ繊細さんが、副業から無理なく「選択できる自由」を築く10ステップをまとめた<b>『3年資産化ロードマップ』</b>（PDF・無料・登録不要）をご用意しています。</p>
+      <a href="${ROADMAP_URL}" target="_blank" rel="noopener">次へ：3年資産化ロードマップを受け取る</a>
     </div>
     <p style="text-align:center;margin-top:18px">あなたのペースで歩み出す『静かな自立』を、心から応援しています！</p>
     <div class="footer">
