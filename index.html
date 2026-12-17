@@ -8,7 +8,7 @@
 <meta property="og:title" content="繊細さんのトリセツ「隠れた才能」発見ナビ">
 <meta property="og:description" content="繊細さん（HSP）専門。12の質問に答えると、あなたの特性と仕事で活きる強みをまとめた、あなた専用のトリセツ＆才能レポートが届きます。">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://harmonic-synergy-startups.github.io/talent-discovery-navi/images/eyecatch.jpg?v=2">
+<meta property="og:image" content="https://harmonic-synergy-startups.github.io/talent-discovery-navi/images/eyecatch.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,9 +16,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#f8f4ee; --card:#ffffff; --ink:#3d3a36; --sub:#7a736b; --line:#e7dfd4;
-  --accent:#6f9a8d; --accent-dark:#557d71; --accent-soft:#e6f0ec;
-  --warm:#d9a06b; --warm-soft:#fbeee0;
+  --bg:#fcf1e6; --card:#fffdfa; --ink:#4a3b33; --sub:#8a766a; --line:#f0dccb;
+  --accent:#d0785a; --accent-dark:#b05f43; --accent-soft:#fbe5da;
+  --warm:#e3a34f; --warm-soft:#fdf0d8;
   color-scheme: light;
 }
 *{box-sizing:border-box}
@@ -50,7 +50,7 @@ p{margin:0 0 1em}
 .btn.ghost{background:transparent;color:var(--sub);font-weight:500;font-size:14px;padding:10px}
 .btn.ghost:hover{color:var(--ink);background:transparent}
 .btn.warm{background:var(--warm)}
-.btn.warm:hover{background:#c88b55}
+.btn.warm:hover{background:#cf8e3c}
 .progress{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-size:14px;color:var(--sub)}
 .bar{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
 .bar span{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
@@ -343,7 +343,7 @@ function renderStart() {
   show(`
     <h1><small>繊細さん（HSP）専門 キャリアカウンセリング</small>繊細さんのトリセツ<br>「隠れた才能」発見ナビ</h1>
     <p class="subtitle">〜12の質問で、あなたの特性と「仕事で活きる強み」が見つかる〜</p>
-    <img class="eyecatch" src="images/eyecatch.jpg?v=2" width="1280" height="714" alt="光る小さな宝物（隠れた才能）を両手で見つけて、目を細めて笑うHIRO">
+    <img class="eyecatch" src="images/eyecatch.jpg?v=3" width="1280" height="714" alt="両手の中で光る小さな宝物（隠れた才能）を、目を輝かせてのぞき込むHIRO">
     <p>こんにちは、初めまして。<br>繊細さん専門起業塾 Harmonic Synergy Startups の「繊細さんのトリセツ「隠れた才能」発見ナビ」へ、ようこそ。</p>
     <p>このナビでは、12の質問を通じて、あなたの内側にある『特性』と『仕事で発揮されやすい強みの可能性』を整理し、あなた専用のトリセツ（取扱説明書）と才能レポートをお届けします。</p>
     <p>向き・不向きを判定するものではありません。これまでの働き方や日々の感覚を振り返り、ご自身の強みやこれからのキャリアの選択肢を再発見するきっかけとして、ご活用くださいね。</p>
@@ -537,7 +537,7 @@ function renderReport() {
     <article class="report" id="report">${pattern === "A" ? reportA(type) : reportB()}</article>
     <div class="tools">
       <button class="btn" id="printBtn">PDFで保存する（印刷）</button>
-      <button class="btn" id="copyBtn" style="background:#8fa9a1">レポートの文章をコピーする</button>
+      <button class="btn" id="copyBtn" style="background:#c99a7c">レポートの文章をコピーする</button>
       <button class="btn ghost" id="retryBtn">もう一度はじめる</button>
     </div>
     <p class="note" style="text-align:center;margin-top:8px">※このページを閉じるとレポートは消えます。保存しておきたい方は、上のボタンをお使いください。</p>
