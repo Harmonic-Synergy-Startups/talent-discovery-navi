@@ -136,8 +136,8 @@ footer.site{text-align:center;font-size:12px;color:var(--sub);margin-top:24px}
    ========================================================= */
 
 const ROADMAP_URL = "https://harmonic-synergy-startups.github.io/three-year-roadmap/";
-// Kindle読者の目印（?from=kindle）を記録する。3つの特典ページは同じドメインなので、記録は共通で使われる
-try { if (/[?&]from=kindle(&|$)/.test(location.search)) localStorage.setItem("hss_from_kindle", "1"); } catch (e) {}
+// Kindle読者の目印（?from=member（旧 ?from=kindle も可））を記録する。3つの特典ページは同じドメインなので、記録は共通で使われる
+try { if (/[?&]from=(member|kindle)(&|$)/.test(location.search)) localStorage.setItem("hss_from_kindle", "1"); } catch (e) {}
 
 /* 回答の値：1＝当てはまる（2点）、2＝どちらとも言えない（1点）、3＝当てはまらない（0点） */
 const CHOICES = [
